@@ -1,0 +1,6 @@
+{
+  "name": "Notepad",
+  "description": "Minimalist offline-first notepad with folders, checklists, formatting, and biometric lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
