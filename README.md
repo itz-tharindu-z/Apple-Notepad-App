@@ -1,6 +1,6 @@
 # Apple Notepad
 
-![Apple Notepad](IMG-20261228-WA6857.jpg)
+![Apple Notepad](IMG-20261228-WA9561.jpg)
 
 Your private, offline-first notes app for Android.
 
@@ -18,4 +18,4 @@ Your private, offline-first notes app for Android.
 
 ## Screenshots
 
-![Screenshots](IMG-20261228-WA9561.jpg)
+![Screenshots](IMG-20261228-WA6857.jpg)
